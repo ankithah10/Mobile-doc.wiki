@@ -92,5 +92,5 @@ url &#39;file:///Volumes/MACPROJ/webrtc/livechatav/livechatandroid/localmaven&#3
 Finally add below line to dependencies section of application gradle file implementation &#39;localrepo:wrtc:1.0.26885&#39;Introduction
 
 This document is prepared to help developers to integrate with Tetherfi Mobile Library to implement Chat, Audio, Video &amp; Collaboration features with Mobile.
-[[link|NextPage]]
+[NextPage]
 [NextPage]:https://github.com/ankithah10/Mobile-doc/wiki/Class-:-Livechat2Api
