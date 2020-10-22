@@ -3,7 +3,7 @@
 This document is prepared to help developers to integrate with Tetherfi Mobile Library to implement Chat, Audio, Video &amp; Collaboration features with Mobile.
 
 # Download
-[[images/sc.png]]
+
 git clone https://gitlab.com/livechatsdk/mobile.git
 
 # Platform support
@@ -59,7 +59,7 @@ Ios : Project -\> Target -> General -> Frameworks,Libraries … -> (+) , then se
 
 Right click on &#39;Res&#39; folder got to new and select as below.
 
-![](RackMultipart20201022-4-1gc0ilm_html_f32842fd2ebb3636.jpg)
+[[images/sc.png]]
 
 Add pasue.mp3 audio file as a raw resource.
 
