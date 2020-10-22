@@ -3,7 +3,7 @@
 This document is prepared to help developers to integrate with Tetherfi Mobile Library to implement Chat, Audio, Video &amp; Collaboration features with Mobile.
 
 # Download
-
+[[images/sc.png]]
 git clone https://gitlab.com/livechatsdk/mobile.git
 
 # Platform support
