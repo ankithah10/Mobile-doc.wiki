@@ -3,6 +3,11 @@ This section covers the Api for text chat, file share &amp; conversation history
 
 ## Construction
 
+**Android**- ``` java 
+new Livechat2Api ( String url );``` 
+**Android**- ``` java 
+new Livechat2Api ( String url );``` 
+
 | [[images/android.png]] | ``` new Livechat2Api ( String url );``` |
 | -----------------------| -------------------------------------|
 |[[images/ios.png]]| ```Livechat2Api ( url:String );```|
