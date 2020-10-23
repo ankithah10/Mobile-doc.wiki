@@ -93,5 +93,5 @@ Finally add below line to dependencies section of application gradle file implem
 
 This document is prepared to help developers to integrate with Tetherfi Mobile Library to implement Chat, Audio, Video &amp; Collaboration features with Mobile.
 
-[Move to Next Page](https://github.com/ankithah10/Mobile-doc/wiki/Class-:-Livechat2Api)
+[Move to Next Page](https://github.com/ankithah10/Mobile-doc/wiki/1.-Class--Livechat2Api)
 
