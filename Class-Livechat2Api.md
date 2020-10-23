@@ -3,9 +3,10 @@ This section covers the Api for text chat, file share &amp; conversation history
 
 ## Construction
 
-|  | new Livechat2Api ( String url ); |
+
+
+| [[images/android.png]] | ``` java new Livechat2Api ( String url );``` |
+|[[images/ios.png]]|```swift Livechat2Api ( url:String );```|
 | --- | --- |
-| [[images/sc.png]] | Livechat2Api ( url:String ); |
 | Construct a new Livechat instance with respective websocket URL |
 
-[[images/ios.png]]
