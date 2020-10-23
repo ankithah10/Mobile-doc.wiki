@@ -7,7 +7,7 @@ This section covers the Api for text chat, file share &amp; conversation history
 | -----------------------| -------------------------------------|
 |[[images/ios.png]]| ```swift Livechat2Api ( url:String );```|
 
-_Construct a new Livechat instance with respective websocket URL_
+Construct a new Livechat instance with respective websocket URL
 
 ## Methods ( class livechat2api )  
 
