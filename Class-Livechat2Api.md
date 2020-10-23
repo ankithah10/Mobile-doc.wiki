@@ -14,5 +14,5 @@ Construct a new Livechat instance with respective websocket URL
 | [[images/android.png]] | ``` void setUserAuth ( String userid, String authToken )  ``` |
 | -----------------------| -------------------------------------|
 |[[images/ios.png]]| ```setUserAuth (userid:String, authToken:String )```|
->Construct a new Livechat instance with respective websocket URL
+Construct a new Livechat instance with respective websocket URL
 
