@@ -14,3 +14,10 @@ This section covers the Api for text chat, file share &amp; conversation history
 | -----------------------| -------------------------------------|
 |[[images/ios.png]]| ```setUserAuth (userid:String, authToken:String )```|
 >Construct a new Livechat instance with respective websocket URL
+
+---------------------- ------------------------------------
+![Tip](images/tip.png)\ Table multiline text bla bla bla bla
+                        bla bla bla bla bla bla bla ... the
+                        blank line below is important 
+
+----------------------------------------------------------------
