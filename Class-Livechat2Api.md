@@ -35,7 +35,7 @@ Set a listener for respective message events. Application may set handlers for a
 #### 3.  unregisterListener
 | [[images/android.png]] | ```void unregisterListener ( String regid, MessageType type )   ``` |
 | -----------------------| -------------------------------------|
-|[[images/ios.png]]| ``` ```|
+|[[images/ios.png]]| ```unregisterListener ( regid: String, type: MessageType ) ```|
 
 Clears out any previously set listeners for given type + regid.
 
@@ -48,11 +48,32 @@ Clears out any previously set listeners for given type + regid.
 | -----------------------| -------------------------------------|
 |[[images/ios.png]]| ```start ( userObject:String, fetch:Bool )```|
 
- Start a text communication session. Refer MessageType.START_STATUS handle the result.
+ Start a text communication session. Refer MessageType. START_STATUS handle the result.
 
 *userObject* - Json String with optional start parameters
 fetch – true if required to take over an existing session
 
+#### 5.sendLv2Message 
+| [[images/android.png]] | ```void sendLv2Message ( MessageType type, String content, SysAddr to, ISendCallback onSent )``` |
+| -----------------------| -------------------------------------|
+|[[images/ios.png]]| ```sendLv2Message ( type: MessageType, content: String, onSent:ISentCallback )```|
+
+Sends out a message of a given type. 
+
+_Type_ -Type of the message , described at the section Messages
+content – Specific to message type , please refer section Messages.
+
+_to_ – SysAddress value indicating destination  
+
+#### 5.end
+| [[images/android.png]] | ```void end ( String reason )``` |
+| -----------------------| -------------------------------------|
+|[[images/ios.png]]| ```end ( reason: String ) ```|
+
+End on going text-chat session, any audio/video sessions ( Ref :  CallSession  ) are expected be ended before this or right along with this call. SDK will not do it for application, reduce to coupling between layers. 
+
+_reason_ -reason code or a user readable string indicating cause lead to end session ( e.g. “USER_TRIGGERED” ). Application can define values to send out.
+ 
 
 
 
