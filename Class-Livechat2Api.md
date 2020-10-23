@@ -5,7 +5,8 @@ This section covers the Api for text chat, file share &amp; conversation history
 
 
 
-| [[images/android.png]] | ``` java new Livechat2Api ( String url );``` |
+| [[images/android.png]] | ``` java 
+new Livechat2Api ( String url );``` |
 | -----------------------| ---------------------------------------------|
 |[[images/ios.png]]| ```swift Livechat2Api ( url:String );```|
 
