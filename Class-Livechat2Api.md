@@ -95,13 +95,13 @@ Text message from an end user
 
 Content, Message content as a string
 
-### 2.TYPING_STATE 
+#### 2.TYPING_STATE 
 
 Typing state end or start from 
 
 Content -  Specific to the application
 
-### 3.DEL_RECIPT
+#### 3.DEL_RECIPT
 
 Delivery – receipt  ( Cloud )
 
