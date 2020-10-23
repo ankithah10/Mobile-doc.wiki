@@ -90,7 +90,7 @@ Param2  : SysAddress of the sender / originator
 
  
 | USER_MESSAGE  	|Text message from an end user Content, Message content as a string |
-------------------------------------------------------------------------------------
+
                                                 
 
 
