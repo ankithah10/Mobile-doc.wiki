@@ -3,11 +3,6 @@ This section covers the Api for text chat, file share &amp; conversation history
 
 ## Construction
 
-**Android**- ``` java 
-new Livechat2Api ( String url );``` 
-**Android**- ``` java 
-new Livechat2Api ( String url );``` 
-
 | [[images/android.png]] | ``` new Livechat2Api ( String url );``` |
 | -----------------------| -------------------------------------|
 |[[images/ios.png]]| ```Livechat2Api ( url:String );```|
@@ -78,6 +73,20 @@ _to_ – SysAddress value indicating destination
 End on going text-chat session, any audio/video sessions ( Ref :  CallSession  ) are expected be ended before this or right along with this call. SDK will not do it for application, reduce to coupling between layers. 
 
 _reason_ -reason code or a user readable string indicating cause lead to end session ( e.g. “USER_TRIGGERED” ). Application can define values to send out.
+
+## Messages
+
+Messages are sent out using sendLv2Message method, and received by the respective handler set at registerListener.
+
+Majority of messages exposed in this API are about end to end communication, hence message sent using sendLv2Message is received by the handler set using registerListener. There are few messages which are exceptional to this ( e.g. FIND_USER, USER_FOUND ). 
+
+Below is the list of message types.  Items marked as *Cloud* are not available with enterprise deployment.
+
+As message handler received 2 string parameters ( named here as Param1 & Param2 respectively ) in addition to MessageType , default mapping of them is as below.
+
+Param1 : Content sent
+Param2  : SysAddress of the sender / originator
+
  
 
 
