@@ -27,7 +27,9 @@ Set a listener for respective message events. Application may set handlers for a
 **Note** : Handler has 2 string parameters which are named as Param1 & Param2 respectively throughout this document.
 
 *type* – Type of the event
+
 *regid* – ID indicating the application/activity, the pair(ID+EventType) represent a unique handler.
+
 *listener* – Swift delegate or Java IMessageListener interface implementation
 
 
