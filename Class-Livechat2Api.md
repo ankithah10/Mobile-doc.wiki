@@ -89,41 +89,41 @@ Param1 : Content sent
 Param2  : SysAddress of the sender / originator
 
  
-#### USER_MESSAGE
+#### 1.USER_MESSAGE
 
 Text message from an end user
 
 Content, Message content as a string
 
-### TYPING_STATE 
+### 2.TYPING_STATE 
 
 Typing state end or start from 
 
 Content -  Specific to the application
 
-### DEL_RECIPT
+### 3.DEL_RECIPT
 
 Delivery – receipt  ( Cloud )
 
 Content - specific to the application
 
-#### PRESENCE  
+#### 4. PRESENCE  
 
 Message indicating user’s presence changes ( Cloud )  
 
-#### USER_FOUND 
+#### 5. USER_FOUND 
 
 Response event for FIND_USER message. This is a receive only type message. Application should not send message out.
 
 Param1 – Information of the selected agent
  	
-#### REQUEST_QUEUED
+#### 6. REQUEST_QUEUED
 
 Response event for FIND_USER message. This is a receive only type message. Application should not send message out.
 
 Param1 – Information of the selected agent
 
-#### START_STATUS
+#### 7. START_STATUS
 
 Response event for the method call start . This is a receive only message
 
