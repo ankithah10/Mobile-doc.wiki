@@ -18,6 +18,6 @@ This section covers the Api for text chat, file share &amp; conversation history
 ---
 **NOTE**
 
-It works with almost all markdown flavours (the below blank line matters).
+|It works with almost all markdown flavours (the below blank line matters).|
 
 ---
