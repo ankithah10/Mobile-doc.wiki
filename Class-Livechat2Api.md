@@ -85,6 +85,7 @@ Below is the list of message types.  Items marked as *Cloud* are not available w
 As message handler received 2 string parameters ( named here as Param1 & Param2 respectively ) in addition to MessageType , default mapping of them is as below.
 
 Param1 : Content sent
+
 Param2  : SysAddress of the sender / originator
 
  
