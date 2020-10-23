@@ -5,7 +5,7 @@ This section covers the Api for text chat, file share &amp; conversation history
 
 | [[images/android.png]] | ``` new Livechat2Api ( String url );``` |
 | -----------------------| -------------------------------------|
-|[[images/ios.png]]| ```swift Livechat2Api ( url:String );```|
+|[[images/ios.png]]| ```Livechat2Api ( url:String );```|
 
 Construct a new Livechat instance with respective websocket URL
 
@@ -13,7 +13,7 @@ Construct a new Livechat instance with respective websocket URL
 #### 1. setUserAuth
 | [[images/android.png]] | ``` void setUserAuth ( String userid, String authToken )``` |
 | -----------------------| -------------------------------------|
-|[[images/ios.png]]| ```setUserAuth (userid:String, authToken:String )```|
+|[[images/ios.png]]| ``` setUserAuth (userid:String, authToken:String )```|
 
  Set external user-id and authentication token using this method prior to calling start.
 
