@@ -32,5 +32,30 @@ Set a listener for respective message events. Application may set handlers for a
 
 *listener* – Swift delegate or Java IMessageListener interface implementation
 
+#### 3.  unregisterListener
+| [[images/android.png]] | ```void unregisterListener ( String regid, MessageType type )   ``` |
+| -----------------------| -------------------------------------|
+|[[images/ios.png]]| ``` ```|
+
+Clears out any previously set listeners for given type + regid.
+
+*type* – Type of the event
+
+*regid* – id set in Ref: registerListener
+
+#### 4. start
+| [[images/android.png]] | ```void start ( String userObject, boolean fetch )  ``` |
+| -----------------------| -------------------------------------|
+|[[images/ios.png]]| ```start ( userObject:String, fetch:Bool )```|
+
+ Start a text communication session. Refer MessageType.START_STATUS handle the result.
+
+*userObject* - Json String with optional start parameters
+fetch – true if required to take over an existing session
+
+
+
+
+
 
 
