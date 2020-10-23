@@ -17,14 +17,14 @@ Construct a new Livechat instance with respective websocket URL
 
  Set external user-id and authentication token using this method prior to calling start.
 
-#### 1.  registerListener
+#### 2.  registerListener
 | [[images/android.png]] | ```void registerListener ( MessageType type, String regid, IMessageListener listener ) ``` |
 | -----------------------| -------------------------------------|
 |[[images/ios.png]]| ```registerListener ( type: MessageType, regid:String, listener: @escaping ((MessageType?, String?, String?)->Void) ) ```|
 
 Set a listener for respective message events. Application may set handlers for all related events it intends to handle.
 
-*Note* : Handler has 2 string parameters which are named as Param1 & Param2 respectively throughout this document.
+**Note** : Handler has 2 string parameters which are named as Param1 & Param2 respectively throughout this document.
 
 *type* – Type of the event
 *regid* – ID indicating the application/activity, the pair(ID+EventType) represent a unique handler.
